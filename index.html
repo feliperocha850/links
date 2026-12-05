@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#030604">
+<title>Felipe Rocha · Nutricionista clínico-esportivo</title>
+<meta name="description" content="Emagrecimento e performance esportiva com alimentação fácil de fazer. App GODIET, Consultoria Elite e canal do YouTube.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#030604;--card:#0a110d;--linha:rgba(255,255,255,.09);--txt:#f2f6f3;--mut:#a9b8ae;--verde:#4ade80;--verde2:#16a34a;--ouro:#fbbf24;--r:22px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.5;min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.fundo{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.fundo i{position:absolute;border-radius:50%;filter:blur(100px);opacity:.28;animation:flutua 18s ease-in-out infinite alternate}
+.fundo i:nth-child(1){width:420px;height:420px;background:#14532d;top:-120px;left:-120px}
+.fundo i:nth-child(2){width:360px;height:360px;background:#7c4a03;bottom:10%;right:-140px;animation-delay:-6s;opacity:.2}
+.fundo i:nth-child(3){width:300px;height:300px;background:#065f46;bottom:-120px;left:10%;animation-delay:-11s;opacity:.22}
+.fundo::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at 50% 0,#000 20%,transparent 75%)}
+@keyframes flutua{to{transform:translate(40px,60px) scale(1.15)}}
+main{position:relative;z-index:1;max-width:640px;margin:0 auto;padding:max(28px,env(safe-area-inset-top)) 18px 40px}
+</style>
+<div class="fundo" aria-hidden="true"><i></i><i></i><i></i></div>
+<main>
+
+<style>
+.topo{display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:8px}
+.perfil{display:flex;align-items:center;gap:12px;margin-bottom:34px}
+.avatar{width:56px;height:56px;border-radius:50%;padding:2.5px;background:conic-gradient(var(--verde),var(--ouro),var(--verde2),var(--verde));flex:none}
+.avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:2px solid var(--bg);display:block}
+.perfil div{text-align:left;font-size:.8rem;color:var(--mut)}
+.perfil strong{display:block;color:var(--txt);font-size:.95rem}
+h1{font-size:clamp(1.75rem,7.2vw,2.55rem);line-height:1.08;font-weight:800;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--verde)}
+h1 em+em{color:var(--ouro)}
+.sub{margin:16px auto 0;max-width:30em;color:var(--mut);font-size:1rem}
+.descer{margin-top:30px;display:inline-flex;align-items:center;gap:10px;padding:8px 18px 8px 8px;border-radius:99px;background:rgba(255,255,255,.06);border:1px solid var(--linha);font-weight:700;font-size:.88rem}
+.descer span{width:28px;height:28px;border-radius:50%;background:var(--ouro);color:#1a1200;display:grid;place-items:center;animation:pula 2s ease-in-out infinite}
+@keyframes pula{50%{transform:translateY(3px)}}
+.topo>*{opacity:0;animation:entra .8s cubic-bezier(.2,.7,.2,1) forwards}
+.topo>*:nth-child(2){animation-delay:.12s}.topo>*:nth-child(3){animation-delay:.24s}.topo>*:nth-child(4){animation-delay:.36s}
+@keyframes entra{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+</style>
+<header class="topo">
+  <div class="perfil"><div class="avatar"><img src="img/avatar.webp" alt="Felipe Rocha"></div><div><strong>Felipe Rocha</strong>@feliperocha_nutri · Nutricionista clínico-esportivo</div></div>
+  <h1><em>Emagrecimento</em> e <em>performance esportiva</em> com alimentação fácil de fazer.</h1>
+  <a class="descer" href="#comecar"><span aria-hidden="true">↓</span>Ver por onde começar</a>
+</header>
+
+<style>
+#comecar{scroll-margin-top:20px;margin:52px 0 14px;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);font-weight:700;text-align:center}
+.cartao{display:flex;margin-bottom:16px;background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.015)),var(--card);border:1px solid var(--linha);border-radius:var(--r);overflow:hidden;opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1),border-color .3s,box-shadow .3s}
+.cartao.vis{opacity:1;transform:none}
+.cartao:hover{border-color:rgba(74,222,128,.4);box-shadow:0 12px 40px -18px rgba(74,222,128,.35)}
+.cartao.inverso{flex-direction:row-reverse}
+.foto{flex:0 0 40%;position:relative;min-height:260px}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.cartao:hover .foto img{transform:scale(1.04)}
+.foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 55%,var(--card))}
+.inverso .foto::after{background:linear-gradient(270deg,transparent 55%,var(--card))}
+.texto{flex:1;padding:22px 20px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:10px;min-width:0}
+.etiqueta{font-size:.62rem;letter-spacing:.14em;font-weight:800;text-transform:uppercase;padding:5px 10px;border-radius:99px;border:1px solid rgba(74,222,128,.35);color:var(--verde);background:rgba(74,222,128,.08)}
+.t-ouro .etiqueta{border-color:rgba(251,191,36,.4);color:var(--ouro);background:rgba(251,191,36,.08)}
+.cartao h2{font-size:1.45rem;line-height:1.15;font-weight:800;letter-spacing:-.01em}
+.cartao h2 em{font-style:normal;color:var(--verde)}
+.t-ouro h2 em{color:var(--ouro)}
+.cartao p{color:var(--mut);font-size:.9rem}
+.cartao p b{color:var(--txt);font-weight:700}
+.botao{position:relative;overflow:hidden;margin-top:6px;display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:13px;font-weight:800;font-size:.9rem;color:#052e16;background:linear-gradient(180deg,#6ee7a0,var(--verde));box-shadow:0 8px 24px -8px rgba(74,222,128,.6);transition:transform .2s}
+.t-ouro .botao{color:#2a1a00;background:linear-gradient(180deg,#fcd34d,var(--ouro));box-shadow:0 8px 24px -8px rgba(251,191,36,.6)}
+.botao:hover{transform:translateY(-2px)}
+.botao::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:brilho 3.6s ease-in-out infinite}
+@keyframes brilho{0%,60%{left:-60%}100%{left:140%}}
+.preco{margin-left:auto;font-weight:800;font-size:1.05rem;color:#052e16;background:linear-gradient(180deg,#6ee7a0,var(--verde));padding:5px 12px;border-radius:99px;white-space:nowrap}
+.linha-titulo{display:flex;align-items:center;gap:10px;width:100%}
+.t-ouro{border-color:rgba(251,191,36,.38);background:linear-gradient(160deg,rgba(251,191,36,.10),rgba(251,191,36,.02) 55%),var(--card);box-shadow:0 0 0 1px rgba(251,191,36,.08) inset}
+.t-ouro:hover{border-color:rgba(251,191,36,.7);box-shadow:0 14px 44px -16px rgba(251,191,36,.45)}
+.t-ouro .foto::after{background:linear-gradient(270deg,transparent 55%,#0e0c06)}
+.t-ouro h2{background:linear-gradient(180deg,#fff3c4,#fbbf24 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.t-ouro h2 em{color:inherit;-webkit-text-fill-color:transparent}
+.t-ouro .botao{background:linear-gradient(180deg,#fde68a,#f59e0b);color:#2a1a00}
+.t-vermelho{--v:#ff2d2d}
+.t-vermelho:hover{border-color:rgba(255,45,45,.5);box-shadow:0 12px 40px -18px rgba(255,45,45,.45)}
+.t-vermelho .etiqueta{display:inline-flex;align-items:center;gap:7px;border-color:rgba(255,45,45,.4);color:#ff6b6b;background:rgba(255,45,45,.09)}
+.etiqueta svg{width:16px;height:12px;flex:none}
+.t-vermelho h2 em{color:#ff4d4d}
+.t-vermelho .botao{color:#fff;background:linear-gradient(180deg,#ff4a4a,#e60000);box-shadow:0 8px 24px -8px rgba(255,0,0,.55)}
+@media (max-width:480px){
+  .cartao,.cartao.inverso{flex-direction:column}
+  .foto{flex:none;min-height:0;height:240px}
+  .foto img{object-position:50% 18%}
+  .foto::after,.inverso .foto::after{background:linear-gradient(180deg,transparent 55%,var(--card))}
+  .texto{padding:6px 20px 22px}
+}
+</style>
+<h3 id="comecar">Comece por aqui</h3>
+
+<a class="cartao" href="https://curso.nutricionistafeliperocha.com.br" aria-label="Conhecer o curso com o app GODIET" id="cartao-app">
+  <div class="foto"><img src="img/terno2.webp" alt="Felipe Rocha de terno" loading="lazy"></div>
+  <div class="texto">
+    <span class="etiqueta">Curso + app</span>
+    <div class="linha-titulo"><h2>App <em>GODIET</em></h2><span class="preco">R$ 29,90</span></div>
+    <p>Cardápios para emagrecimento, check-in diário, planos de devocional. <b>Tudo no seu celular.</b> Disponível junto com o curso <b>Códigos do Emagrecimento e Saúde</b>.</p>
+    <span class="botao">Eu quero <span aria-hidden="true">→</span></span>
+  </div>
+</a>
+
+<a class="cartao inverso t-ouro" href="https://wa.me/5521999885112?text=Ol%C3%A1%2C%20Felipe!%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20mais%20sobre%20a%20Consultoria%20Elite." aria-label="Falar no WhatsApp sobre a Consultoria Elite">
+  <div class="foto"><img src="img/terno.webp" alt="Felipe Rocha sorrindo, de terno" loading="lazy"></div>
+  <div class="texto">
+    <span class="etiqueta">Consultoria Elite</span>
+    <h2>Acompanhamento <em>individual</em></h2>
+    <p>Estratégia alimentar para <b>sua rotina</b>, com ajustes e acompanhamento próximo. Me chame no WhatsApp para começar.</p>
+    <span class="botao">Falar no WhatsApp <span aria-hidden="true">→</span></span>
+  </div>
+</a>
+
+<a class="cartao t-vermelho" href="https://www.youtube.com/channel/UCeh3gLubiXNifSk2GGqV4ZA" aria-label="Abrir o canal do YouTube">
+  <div class="foto"><img src="img/palco.webp" alt="Felipe Rocha falando ao microfone" loading="lazy"></div>
+  <div class="texto">
+    <span class="etiqueta"><svg viewBox="0 0 24 17" aria-hidden="true"><path fill="#ff0000" d="M23.5 2.7A3 3 0 0 0 21.4.5C19.5 0 12 0 12 0S4.5 0 2.6.5A3 3 0 0 0 .5 2.7C0 4.6 0 8.5 0 8.5s0 3.9.5 5.8a3 3 0 0 0 2.1 2.2c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.2c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8z"/><path fill="#fff" d="m9.6 12.1 6.2-3.6-6.2-3.6z"/></svg>Canal do YouTube</span>
+    <h2>No <em>YouTube</em></h2>
+    <p>Vídeos sobre <b>emagrecimento, alimentação, performance e propósito</b>. Inscreva-se para não perder.</p>
+    <span class="botao">Se inscrever no canal <span aria-hidden="true">→</span></span>
+  </div>
+</a>
+
+<style>
+footer{margin-top:34px;text-align:center;font-size:.78rem;color:var(--mut)}
+footer a{color:var(--txt);font-weight:700;border-bottom:1px solid var(--linha)}
+</style>
+<footer>© Felipe Rocha · <a href="https://www.instagram.com/feliperocha_nutri/">@feliperocha_nutri</a></footer>
+</main>
+<script>
+(function(){
+  var cs=[].slice.call(document.querySelectorAll('.cartao'));
+  if(!('IntersectionObserver' in window)){cs.forEach(function(c){c.classList.add('vis')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}})},{threshold:.15});
+  cs.forEach(function(c){io.observe(c)});
+})();
+</script>
+</body>
+</html>
